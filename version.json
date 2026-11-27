@@ -1,7 +1,7 @@
 {
   "package": "com.parami.weping",
-  "versionCode": 5,
-  "versionName": "1.0.4",
+  "versionCode": 6,
+  "versionName": "1.0.5",
   "certSha256": "e7e18626ed372eb7622bc51b70641589d2b82e36fc4f09ee69fcecedeb8331c2",
   "apkUrl": "https://github.com/ziyinpromax/flash-signal/releases/download/v1.0.5/WePing.apk"
 }
